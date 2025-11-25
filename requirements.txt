@@ -1,0 +1,7 @@
+beautifulsoup4
+python-dotenv
+tweepy
+langchain
+requests
+langchain[google-genai]
+pydantic
